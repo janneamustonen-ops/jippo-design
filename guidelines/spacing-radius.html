@@ -1,0 +1,24 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Radius & edges" subtitle="Sharp by default — minimal rounding" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px 24px; background: var(--surface-base); font-family: var(--font-mono); }
+  .row { display: flex; gap: 18px; align-items: flex-end; }
+  .item { text-align: center; }
+  .box { width: 70px; height: 56px; background: var(--jippo-black); }
+  .box.r { background: var(--jippo-red); }
+  .lab { font-size: 10px; color: var(--text-muted); margin-top: 7px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="box" style="border-radius:var(--radius-none)"></div><div class="lab">none · 0</div></div>
+    <div class="item"><div class="box" style="border-radius:var(--radius-sm)"></div><div class="lab">sm · 4</div></div>
+    <div class="item"><div class="box r" style="border-radius:var(--radius-md)"></div><div class="lab">md · 6</div></div>
+    <div class="item"><div class="box r" style="border-radius:var(--radius-pill);width:110px"></div><div class="lab">pill · chips</div></div>
+  </div>
+</body>
+</html>

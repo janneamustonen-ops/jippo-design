@@ -1,0 +1,46 @@
+/* JIPPO — Typography tokens
+   Headlines: "Noka Bold" (the brand's licensed headline face, self-hosted)
+   — used UPPERCASE, tight, heavy.
+   Body / UI: Montserrat — the brand's body face. */
+
+:root {
+  /* ── Families ────────────────────────────────────────────── */
+  --font-display: "Noka", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* ── Weights ─────────────────────────────────────────────── */
+  --fw-regular: 400; /* @kind other */
+  --fw-medium: 500; /* @kind other */
+  --fw-semibold: 600; /* @kind other */
+  --fw-bold: 700; /* @kind other */
+  --fw-black: 900; /* @kind other */
+
+  /* ── Display scale (Noka, uppercase) ─────────────────────── */
+  --text-display-1: 88px;   /* hero — "ASENNE PUNAISELLA" */
+  --text-display-2: 64px;
+  --text-display-3: 48px;
+  --text-headline: 34px;
+  --text-title: 26px;
+  --text-subtitle: 20px;
+
+  /* ── Body scale (Montserrat) ─────────────────────────────── */
+  --text-lead: 19px;
+  --text-base: 16px;
+  --text-sm: 14px;
+  --text-xs: 12px;
+  --text-overline: 12px;    /* uppercase labels */
+
+  /* ── Line heights ────────────────────────────────────────── */
+  --lh-tight: 0.95;     /* @kind other */
+  --lh-snug: 1.1; /* @kind other */
+  --lh-normal: 1.5; /* @kind other */
+  --lh-relaxed: 1.65; /* @kind other */
+
+  /* ── Tracking ────────────────────────────────────────────── */
+  --tracking-display: -0.01em; /* @kind other */
+  --tracking-tight: -0.005em; /* @kind other */
+  --tracking-normal: 0; /* @kind other */
+  --tracking-wide: 0.04em; /* @kind other */
+  --tracking-overline: 0.14em; /* @kind other */
+}

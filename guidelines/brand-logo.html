@@ -1,0 +1,26 @@
+<!-- @dsCard group="Brand" viewport="700x180" name="Logo lockups" subtitle="Vertical & horizontal, light / dark" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .pane { height: 180px; display: flex; align-items: center; justify-content: center; gap: 28px; }
+  .light { background: var(--jippo-white); }
+  .dark { background: var(--jippo-black); }
+  img { height: 96px; width: auto; }
+  .vaaka { height: 56px; }
+</style>
+</head>
+<body>
+  <div class="pane light">
+    <img src="../assets/logo-pysty.png" alt="JIPPO vertical logo">
+    <img class="vaaka" src="../assets/logo-vaaka.png" alt="JIPPO horizontal logo">
+  </div>
+  <div class="pane dark">
+    <img src="../assets/logo-pysty-white.png" alt="JIPPO vertical logo white">
+    <img class="vaaka" src="../assets/logo-vaaka-white.png" alt="JIPPO horizontal logo white">
+  </div>
+</body>
+</html>

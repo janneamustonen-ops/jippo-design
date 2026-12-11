@@ -1,0 +1,28 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Section divider" subtitle="Black with red rule + number" -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0}
+  .slide{width:1280px;height:720px;position:relative;overflow:hidden;background:var(--jippo-black);font-family:var(--font-body);display:flex;flex-direction:column;justify-content:center;padding:0 96px}
+  .slash{position:absolute;right:-60px;bottom:-40px;width:620px;height:620px;background:url(../assets/pattern-black.jpg) center/cover;clip-path:polygon(30% 0,100% 0,100% 100%,0 100%);opacity:.7}
+  .num{font-family:var(--font-display);font-weight:900;font-size:30px;color:var(--jippo-red);letter-spacing:.04em}
+  .rule{height:3px;background:var(--jippo-red);width:120px;margin:20px 0 28px}
+  h1{font-family:var(--font-display);font-weight:900;text-transform:uppercase;color:#fff;font-size:88px;line-height:.92;letter-spacing:-.01em;margin:0;position:relative;max-width:760px}
+  p{position:relative;color:rgba(255,255,255,.72);font-size:22px;max-width:560px;margin:26px 0 0;line-height:1.5}
+  .crest{position:absolute;top:48px;right:56px;height:56px}
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="slash"></div>
+    <img class="crest" src="../assets/crest.png" alt="JIPPO">
+    <div class="num">01</div>
+    <div class="rule"></div>
+    <h1>Joukkue ja<br>kausi</h1>
+    <p>Katsaus pelaajistoon, valmennukseen ja tavoitteisiin tulevalle kaudelle.</p>
+  </div>
+</body>
+</html>

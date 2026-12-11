@@ -1,0 +1,69 @@
+/* JIPPO — Base element styling & brand utilities
+   Opt-in: consumers link styles.css for tokens; these base rules give
+   sensible brand defaults and a few reusable motifs (rules, patterns,
+   the diagonal cut). Scope-light: only resets body type + helpers. */
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-body);
+  background: var(--surface-base);
+  font-size: var(--text-base);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ── Display headline helper ──────────────────────────────── */
+.jippo-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-black);
+  text-transform: uppercase;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--text-strong);
+}
+
+/* ── Uppercase eyebrow / overline ─────────────────────────── */
+.jippo-overline {
+  font-family: var(--font-body);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  font-size: var(--text-overline);
+  letter-spacing: var(--tracking-overline);
+  color: var(--text-accent);
+}
+
+/* ── The signature hairline rule with shield/word at the end ─ */
+.jippo-rule {
+  height: var(--rule-width);
+  background: var(--rule-red);
+  border: 0;
+  width: 100%;
+}
+.jippo-rule--white { background: var(--jippo-white); }
+
+/* ── Asset URL tokens ─────────────────────────────────────────
+   url() in this file resolves relative to THIS file (tokens/base.css), so
+   paths step up to the project-root assets/ folder. Custom-property url()s
+   resolve against the defining stylesheet, so they work from any consuming page. */
+:root {
+  --asset-shield: url("../assets/crest.png");           /* @kind other */
+  --asset-shield-black: url("../assets/crest.png"); /* @kind other */
+  --asset-logo-vaaka: url("../assets/logo-vaaka.png");   /* @kind other */
+  --asset-logo-vaaka-white: url("../assets/logo-vaaka-white.png"); /* @kind other */
+  --asset-logo-pysty: url("../assets/logo-pysty.png");   /* @kind other */
+  --asset-logo-pysty-white: url("../assets/logo-pysty-white.png"); /* @kind other */
+  --asset-pattern-red: url("../assets/pattern-red.jpg"); /* @kind other */
+  --asset-pattern-black: url("../assets/pattern-black.jpg"); /* @kind other */
+  --asset-pattern-redblack: url("../assets/pattern-red-black.jpg"); /* @kind other */
+}
+
+/* ── Brand pattern backgrounds ────────────────────────────── */
+.jippo-pattern-red { background: var(--jippo-red) url("../assets/pattern-red.jpg") center/cover; }
+.jippo-pattern-black { background: var(--jippo-black) url("../assets/pattern-black.jpg") center/cover; }
+.jippo-pattern-redblack { background: var(--jippo-black) url("../assets/pattern-red-black.jpg") center/cover; }
+
+/* ── Diagonal-cut clip (the JIPPO "slash") ────────────────── */
+.jippo-slash {
+  clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
+}

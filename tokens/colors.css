@@ -1,0 +1,61 @@
+/* JIPPO — Color tokens
+   Sampled from the official brand assets. The brand runs on a tight,
+   high-contrast palette: JIPPO red, deep black, white and a silver/steel
+   accent (the shield outline). No tints beyond these. */
+
+:root {
+  /* ── Brand core ───────────────────────────────────────────── */
+  --jippo-red: #ea0b2a;        /* primary — "Asenne punaisella" */
+  --jippo-red-dark: #c20a22;   /* pressed / shaded red (pattern shadow) */
+  --jippo-red-deep: #a50819;    /* deepest red, rare */
+  --jippo-black: #0a0a0a;      /* deep black surfaces */
+  --jippo-ink: #000000;        /* true black, print */
+  --jippo-white: #ffffff;
+  --jippo-silver: #a7a9ac;     /* shield outline / metallic accent */
+  --jippo-steel: #c8cacd;      /* lighter silver */
+
+  /* ── Neutral ramp (cool grays, photographic b&w world) ───── */
+  --gray-950: #0a0a0a;
+  --gray-900: #141414;
+  --gray-800: #1f1f1f;
+  --gray-700: #2e2e2e;
+  --gray-600: #4a4a4a;
+  --gray-500: #6b6b6b;
+  --gray-400: #9a9a9a;
+  --gray-300: #c4c4c4;
+  --gray-200: #e2e2e2;
+  --gray-100: #f0f0f0;
+  --gray-50:  #f7f7f7;
+
+  /* ── Semantic — surfaces ─────────────────────────────────── */
+  --surface-base: var(--jippo-white);
+  --surface-dark: var(--jippo-black);
+  --surface-red: var(--jippo-red);
+  --surface-card: var(--jippo-white);
+  --surface-card-dark: var(--gray-900);
+  --surface-muted: var(--gray-50);
+
+  /* ── Semantic — text ─────────────────────────────────────── */
+  --text-strong: var(--jippo-black);
+  --text-body: var(--gray-800);
+  --text-muted: var(--gray-500);
+  --text-on-red: var(--jippo-white);
+  --text-on-dark: var(--jippo-white);
+  --text-on-dark-muted: var(--gray-400);
+  --text-accent: var(--jippo-red);
+
+  /* ── Semantic — lines & borders ──────────────────────────── */
+  --border-subtle: var(--gray-200);
+  --border-strong: var(--jippo-black);
+  --border-on-dark: rgba(255,255,255,0.14);
+  --rule-red: var(--jippo-red);
+
+  /* ── Status (sport context: win / draw / loss) ───────────── */
+  --status-win: #1e9e54;
+  --status-draw: var(--jippo-silver);
+  --status-loss: var(--jippo-red);
+  --status-live: var(--jippo-red);
+
+  /* ── Focus ───────────────────────────────────────────────── */
+  --focus-ring: var(--jippo-red);
+}

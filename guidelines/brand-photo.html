@@ -1,0 +1,26 @@
+<!-- @dsCard group="Brand" viewport="700x200" name="Photo treatment" subtitle="Grayscale + dark overlay + red graphic layer" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; height: 200px; position: relative; overflow: hidden; background: var(--jippo-black); }
+  .photo { position: absolute; inset: 0; background: url(../assets/photo-celebration-clean.jpg) center 26%/cover; filter: grayscale(1) contrast(1.05); }
+  .overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,10,.15), rgba(10,10,10,.78)); }
+  .slash { position: absolute; left: -40px; top: 0; bottom: 0; width: 260px; background: url(../assets/pattern-red.jpg) center/cover; clip-path: polygon(0 0, 70% 0, 100% 100%, 0 100%); opacity: .92; }
+  .content { position: absolute; left: 28px; bottom: 22px; right: 28px; }
+  .eyebrow { font-family: var(--font-body); font-weight: 700; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+  h1 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; color: #fff; margin: 4px 0 0; font-size: 38px; line-height: .95; }
+</style>
+</head>
+<body>
+  <div class="photo"></div>
+  <div class="overlay"></div>
+  <div class="slash"></div>
+  <div class="content">
+    <div class="eyebrow">Kotiottelu · 19.6.</div>
+    <h1>Tule mukaan<br>katsomoon</h1>
+  </div>
+</body>
+</html>

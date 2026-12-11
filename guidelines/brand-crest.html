@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" viewport="700x180" name="The crest" subtitle="Shield + angular J — primary mark" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+  .pane { height: 180px; display: flex; align-items: center; justify-content: center; }
+  .photo { background: url(../assets/photo-celebration-clean.jpg) center 40%/cover; position: relative; }
+  .photo::before { content: ""; position: absolute; inset: 0; background: rgba(10,10,10,.55); }
+  .photo img { position: relative; filter: grayscale(0); }
+  .black { background: var(--jippo-black); }
+  .white { background: var(--jippo-white); }
+  img { height: 120px; }
+</style>
+</head>
+<body>
+  <div class="pane white"><img src="../assets/crest.png" alt="JIPPO crest"></div>
+  <div class="pane black"><img src="../assets/crest.png" alt="JIPPO crest on black"></div>
+  <div class="pane photo"><img src="../assets/crest.png" alt="JIPPO crest on imagery"></div>
+</body>
+</html>

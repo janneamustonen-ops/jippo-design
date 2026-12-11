@@ -1,0 +1,369 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/brand/**",
+              "components/core/**",
+              "components/forms/**",
+              "components/sport/**",
+              "ui_kits/matchday/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Noka|Montserrat|Spline Sans Mono))/i]",
+        "message": "Font not provided by the design system. Available: Noka, Montserrat, Spline Sans Mono."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:tone|dot|children|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: tone, dot, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='tone'] > Literal[value!=/^(?:red|dark|win|draw|loss|live|silver|outline)$/]",
+        "message": "<Badge> tone must be one of 'red' | 'dark' | 'win' | 'draw' | 'loss' | 'live' | 'silver' | 'outline'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|uppercase|block|disabled|children|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, uppercase, block, disabled, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|dark|outline|ghost)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'dark' | 'outline' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:dark|accent|pattern|padding|interactive|children|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: dark, accent, pattern, padding, interactive, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Crest'] > JSXAttribute > JSXIdentifier[name!=/^(?:mark|size|title|key|ref|className|style|children)$/]",
+        "message": "<Crest> doesn't accept that prop. Declared props: mark, size, title."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Crest'] > JSXAttribute[name.name='mark'] > Literal[value!=/^(?:shield|shield-black|logo-vaaka|logo-vaaka-white|logo-pysty|logo-pysty-white)$/]",
+        "message": "<Crest> mark must be one of 'shield' | 'shield-black' | 'logo-vaaka' | 'logo-vaaka-white' | 'logo-pysty' | 'logo-pysty-white'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Input'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|hint|invalid|style|key|ref|className|style|children)$/]",
+        "message": "<Input> doesn't accept that prop. Declared props: label, hint, invalid, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ScoreLine'] > JSXAttribute > JSXIdentifier[name!=/^(?:home|away|homeScore|awayScore|status|live|kickoff|dark|key|ref|className|style|children)$/]",
+        "message": "<ScoreLine> doesn't accept that prop. Declared props: home, away, homeScore, awayScore, status, live, kickoff, dark."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionRule'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|align|color|crest|key|ref|className|style|children)$/]",
+        "message": "<SectionRule> doesn't accept that prop. Declared props: label, align, color, crest."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionRule'] > JSXAttribute[name.name='align'] > Literal[value!=/^(?:left|right)$/]",
+        "message": "<SectionRule> align must be one of 'left' | 'right'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionRule'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:red|white|black)$/]",
+        "message": "<SectionRule> color must be one of 'red' | 'white' | 'black'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StatBlock'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|label|sub|accent|dark|align|key|ref|className|style|children)$/]",
+        "message": "<StatBlock> doesn't accept that prop. Declared props: value, label, sub, accent, dark, align."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StatBlock'] > JSXAttribute[name.name='align'] > Literal[value!=/^(?:left|center)$/]",
+        "message": "<StatBlock> align must be one of 'left' | 'center'."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "Crest": {
+        "replaces": []
+      },
+      "Input": {
+        "replaces": []
+      },
+      "ScoreLine": {
+        "replaces": []
+      },
+      "SectionRule": {
+        "replaces": []
+      },
+      "StatBlock": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--asset-logo-pysty",
+      "--asset-logo-pysty-white",
+      "--asset-logo-vaaka",
+      "--asset-logo-vaaka-white",
+      "--asset-pattern-black",
+      "--asset-pattern-red",
+      "--asset-pattern-redblack",
+      "--asset-shield",
+      "--asset-shield-black",
+      "--border-on-dark",
+      "--border-strong",
+      "--border-subtle",
+      "--border-width",
+      "--border-width-thick",
+      "--container-max",
+      "--dur-base",
+      "--dur-fast",
+      "--dur-slow",
+      "--ease-in-out",
+      "--ease-out",
+      "--focus-ring",
+      "--font-body",
+      "--font-display",
+      "--font-mono",
+      "--fw-black",
+      "--fw-bold",
+      "--fw-medium",
+      "--fw-regular",
+      "--fw-semibold",
+      "--gray-100",
+      "--gray-200",
+      "--gray-300",
+      "--gray-400",
+      "--gray-50",
+      "--gray-500",
+      "--gray-600",
+      "--gray-700",
+      "--gray-800",
+      "--gray-900",
+      "--gray-950",
+      "--jippo-black",
+      "--jippo-ink",
+      "--jippo-red",
+      "--jippo-red-dark",
+      "--jippo-red-deep",
+      "--jippo-silver",
+      "--jippo-steel",
+      "--jippo-white",
+      "--lh-normal",
+      "--lh-relaxed",
+      "--lh-snug",
+      "--lh-tight",
+      "--radius-md",
+      "--radius-none",
+      "--radius-pill",
+      "--radius-sm",
+      "--radius-xs",
+      "--rule-red",
+      "--rule-width",
+      "--shadow-card",
+      "--shadow-none",
+      "--shadow-raised",
+      "--shadow-red",
+      "--skew-angle",
+      "--space-0",
+      "--space-1",
+      "--space-10",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--space-9",
+      "--status-draw",
+      "--status-live",
+      "--status-loss",
+      "--status-win",
+      "--surface-base",
+      "--surface-card",
+      "--surface-card-dark",
+      "--surface-dark",
+      "--surface-muted",
+      "--surface-red",
+      "--text-accent",
+      "--text-base",
+      "--text-body",
+      "--text-display-1",
+      "--text-display-2",
+      "--text-display-3",
+      "--text-headline",
+      "--text-lead",
+      "--text-muted",
+      "--text-on-dark",
+      "--text-on-dark-muted",
+      "--text-on-red",
+      "--text-overline",
+      "--text-sm",
+      "--text-strong",
+      "--text-subtitle",
+      "--text-title",
+      "--text-xs",
+      "--tracking-display",
+      "--tracking-normal",
+      "--tracking-overline",
+      "--tracking-tight",
+      "--tracking-wide"
+    ],
+    "tokenKinds": {
+      "--jippo-red": "color",
+      "--jippo-red-dark": "color",
+      "--jippo-red-deep": "color",
+      "--jippo-black": "color",
+      "--jippo-ink": "color",
+      "--jippo-white": "color",
+      "--jippo-silver": "color",
+      "--jippo-steel": "color",
+      "--gray-950": "color",
+      "--gray-900": "color",
+      "--gray-800": "color",
+      "--gray-700": "color",
+      "--gray-600": "color",
+      "--gray-500": "color",
+      "--gray-400": "color",
+      "--gray-300": "color",
+      "--gray-200": "color",
+      "--gray-100": "color",
+      "--gray-50": "color",
+      "--surface-base": "color",
+      "--surface-dark": "color",
+      "--surface-red": "color",
+      "--surface-card": "color",
+      "--surface-card-dark": "color",
+      "--surface-muted": "color",
+      "--text-strong": "font",
+      "--text-body": "font",
+      "--text-muted": "font",
+      "--text-on-red": "font",
+      "--text-on-dark": "font",
+      "--text-on-dark-muted": "font",
+      "--text-accent": "font",
+      "--border-subtle": "color",
+      "--border-strong": "color",
+      "--border-on-dark": "color",
+      "--rule-red": "color",
+      "--status-win": "color",
+      "--status-draw": "color",
+      "--status-loss": "color",
+      "--status-live": "color",
+      "--focus-ring": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--font-mono": "font",
+      "--fw-regular": "other",
+      "--fw-medium": "other",
+      "--fw-semibold": "other",
+      "--fw-bold": "other",
+      "--fw-black": "other",
+      "--text-display-1": "font",
+      "--text-display-2": "font",
+      "--text-display-3": "font",
+      "--text-headline": "font",
+      "--text-title": "font",
+      "--text-subtitle": "font",
+      "--text-lead": "font",
+      "--text-base": "font",
+      "--text-sm": "font",
+      "--text-xs": "font",
+      "--text-overline": "font",
+      "--lh-tight": "other",
+      "--lh-snug": "other",
+      "--lh-normal": "other",
+      "--lh-relaxed": "other",
+      "--tracking-display": "other",
+      "--tracking-tight": "other",
+      "--tracking-normal": "other",
+      "--tracking-wide": "other",
+      "--tracking-overline": "other",
+      "--space-0": "spacing",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--space-9": "spacing",
+      "--space-10": "spacing",
+      "--radius-none": "radius",
+      "--radius-xs": "radius",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-pill": "radius",
+      "--border-width": "spacing",
+      "--border-width-thick": "spacing",
+      "--rule-width": "spacing",
+      "--shadow-none": "shadow",
+      "--shadow-card": "shadow",
+      "--shadow-raised": "shadow",
+      "--shadow-red": "shadow",
+      "--ease-out": "other",
+      "--ease-in-out": "other",
+      "--dur-fast": "other",
+      "--dur-base": "other",
+      "--dur-slow": "other",
+      "--container-max": "spacing",
+      "--skew-angle": "other",
+      "--asset-shield": "other",
+      "--asset-shield-black": "other",
+      "--asset-logo-vaaka": "other",
+      "--asset-logo-vaaka-white": "other",
+      "--asset-logo-pysty": "other",
+      "--asset-logo-pysty-white": "other",
+      "--asset-pattern-red": "other",
+      "--asset-pattern-black": "other",
+      "--asset-pattern-redblack": "other"
+    },
+    "fontFamilies": [
+      "Montserrat",
+      "Noka",
+      "Spline Sans Mono"
+    ]
+  }
+}

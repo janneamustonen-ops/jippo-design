@@ -1,0 +1,33 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Title slide" subtitle="Photo hero + headline" -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0}
+  .slide{width:1280px;height:720px;position:relative;overflow:hidden;background:var(--jippo-black);font-family:var(--font-body)}
+  .photo{position:absolute;inset:0;background:url(../assets/photo-celebration-clean.jpg) center 42%/cover;filter:grayscale(1) contrast(1.06)}
+  .grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.25),rgba(10,10,10,.55) 55%,rgba(10,10,10,.95))}
+  .slash{position:absolute;top:0;right:0;bottom:0;width:430px;background:url(../assets/pattern-red.jpg) center/cover;clip-path:polygon(40% 0,100% 0,100% 100%,0 100%);opacity:.95}
+  .crest{position:absolute;top:48px;left:56px;height:64px}
+  .content{position:absolute;left:56px;bottom:64px;right:380px}
+  .eyebrow{font-weight:700;font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:14px}
+  h1{font-family:var(--font-display);font-weight:900;text-transform:uppercase;color:#fff;font-size:104px;line-height:.88;letter-spacing:-.01em;margin:0}
+  .meta{margin-top:22px;font-family:var(--font-mono);font-size:18px;color:var(--jippo-red);letter-spacing:.06em}
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="photo"></div>
+    <div class="grad"></div>
+    <div class="slash"></div>
+    <img class="crest" src="../assets/logo-vaaka-white.png" alt="JIPPO">
+    <div class="content">
+      <div class="eyebrow">Kausi 2025 · Ykkösliiga</div>
+      <h1>Asenne<br>punaisella</h1>
+      <div class="meta">JIPPO JOENSUU · KAUSIKATSAUS</div>
+    </div>
+  </div>
+</body>
+</html>

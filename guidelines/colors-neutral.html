@@ -1,0 +1,32 @@
+<!-- @dsCard group="Colors" viewport="700x130" name="Neutral ramp" subtitle="Cool grays for the b&w world" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 18px; background: var(--surface-base); font-family: var(--font-mono); }
+  .row { display: flex; }
+  .sw { flex: 1; }
+  .chip { height: 56px; }
+  .lab { font-size: 10px; color: var(--text-muted); text-align: center; padding-top: 6px; }
+  .first .chip { border-top-left-radius: var(--radius-sm); border-bottom-left-radius: var(--radius-sm); }
+  .last .chip { border-top-right-radius: var(--radius-sm); border-bottom-right-radius: var(--radius-sm); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw first"><div class="chip" style="background:var(--gray-950)"></div><div class="lab">950</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-900)"></div><div class="lab">900</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-800)"></div><div class="lab">800</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-700)"></div><div class="lab">700</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-600)"></div><div class="lab">600</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-500)"></div><div class="lab">500</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-400)"></div><div class="lab">400</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-300)"></div><div class="lab">300</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-200)"></div><div class="lab">200</div></div>
+    <div class="sw"><div class="chip" style="background:var(--gray-100)"></div><div class="lab">100</div></div>
+    <div class="sw last"><div class="chip" style="background:var(--gray-50);border:1px solid var(--border-subtle)"></div><div class="lab">50</div></div>
+  </div>
+</body>
+</html>

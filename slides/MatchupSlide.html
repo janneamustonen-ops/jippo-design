@@ -1,0 +1,40 @@
+<!-- @dsCard group="Slides" viewport="1280x720" name="Matchup slide" subtitle="Fixture announcement" -->
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0}
+  .slide{width:1280px;height:720px;position:relative;overflow:hidden;background:var(--jippo-black);font-family:var(--font-body)}
+  .top{position:absolute;top:0;left:0;right:0;height:96px;background:url(../assets/pattern-red-black.jpg) center/cover;clip-path:polygon(0 0,100% 0,100% 60%,0 100%)}
+  .badge{position:absolute;top:30px;left:56px;font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:26px;color:#fff;letter-spacing:.02em;z-index:2}
+  .crest{position:absolute;top:26px;right:56px;height:48px;z-index:2}
+  .match{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:64px}
+  .team{display:flex;flex-direction:column;align-items:center;gap:22px}
+  .team .nm{font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:56px;color:#fff;line-height:1}
+  .team img{height:150px}
+  .team .pk{width:150px;height:150px;border:3px solid var(--border-on-dark);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:900;font-size:60px;color:var(--jippo-silver)}
+  .vs{font-family:var(--font-display);font-weight:900;font-size:72px;color:var(--jippo-red)}
+  .foot{position:absolute;bottom:56px;left:0;right:0;text-align:center}
+  .foot .dt{font-family:var(--font-mono);font-size:28px;color:#fff;letter-spacing:.08em}
+  .foot .pl{font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--jippo-red);margin-top:10px}
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="top"></div>
+    <div class="badge">Kotiottelu</div>
+    <img class="crest" src="../assets/logo-vaaka-white.png" alt="JIPPO">
+    <div class="match">
+      <div class="team"><img src="../assets/crest.png" alt="JIPPO"><div class="nm">JIPPO</div></div>
+      <div class="vs">VS</div>
+      <div class="team"><div class="pk">PK</div><div class="nm">PK-35</div></div>
+    </div>
+    <div class="foot">
+      <div class="dt">KE 19.6. KLO 18:30</div>
+      <div class="pl">Mehtimäen stadion · Joensuu</div>
+    </div>
+  </div>
+</body>
+</html>

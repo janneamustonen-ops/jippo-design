@@ -1,0 +1,47 @@
+/* JIPPO — Spacing, radius, shadow, motion
+   The brand is sharp and architectural: hard edges, near-zero radius,
+   flat fills, decisive diagonal cuts. Shadows are used sparingly. */
+
+:root {
+  /* ── Spacing scale (4px base) ────────────────────────────── */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* ── Radius — JIPPO is sharp. Default to crisp corners. ───── */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;       /* default control radius — restrained */
+  --radius-pill: 999px;   /* tags / chips only */
+
+  /* ── Borders ─────────────────────────────────────────────── */
+  --border-width: 1.5px;
+  --border-width-thick: 3px;
+  --rule-width: 2px;       /* the signature red / white hairline rule */
+
+  /* ── Shadows — minimal, no soft glows ────────────────────── */
+  --shadow-none: none;
+  --shadow-card: 0 2px 10px rgba(10,10,10,0.10);
+  --shadow-raised: 0 8px 28px rgba(10,10,10,0.18);
+  --shadow-red: 0 6px 22px rgba(234,11,42,0.32);
+
+  /* ── Motion — quick, athletic, no bounce ─────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 200ms; /* @kind other */
+  --dur-slow: 360ms; /* @kind other */
+
+  /* ── Layout ──────────────────────────────────────────────── */
+  --container-max: 1200px;
+  --skew-angle: -12deg;    /* @kind other */
+}

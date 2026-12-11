@@ -1,0 +1,19 @@
+/* JIPPO — Web fonts
+   ──────────────────────────────────────────────────────────────
+   DISPLAY (headlines): "Noka Bold" — the brand's licensed headline face,
+   now self-hosted from assets/fonts/. Used UPPERCASE, heavy, tight.
+   BODY/UI: Montserrat — the brand's body face. Loaded from Google Fonts
+   for the full weight range (400/500/600/700); the supplied
+   Montserrat-Regular.ttf is self-hosted as the 400 fallback.
+   MONO: Spline Sans Mono — for stats / scoreboards / data. */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap");
+
+/* Licensed headline face — self-hosted */
+@font-face {
+  font-family: "Noka";
+  src: url("../assets/fonts/Noka-Bold.ttf") format("truetype");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}

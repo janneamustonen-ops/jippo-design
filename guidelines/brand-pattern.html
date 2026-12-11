@@ -1,0 +1,18 @@
+<!-- @dsCard group="Brand" viewport="700x160" name="The slash pattern" subtitle="Diagonal halftone — red / black / red-on-black" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; height: 160px; }
+  .p { background-size: cover; background-position: center; position: relative; }
+  .p span { position: absolute; left: 10px; bottom: 8px; font-family: var(--font-body); font-weight: 700; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+</style>
+</head>
+<body>
+  <div class="p" style="background-image:url(../assets/pattern-red.jpg)"><span>Red</span></div>
+  <div class="p" style="background-image:url(../assets/pattern-black.jpg)"><span>Black</span></div>
+  <div class="p" style="background-image:url(../assets/pattern-red-black.jpg)"><span>Red + Black</span></div>
+</body>
+</html>
